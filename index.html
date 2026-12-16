@@ -1,45 +1,144 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f4f0">
-  <meta name="description" content="A simple home for your website and images.">
-  <title>My Website</title>
-  <style>
-    :root {
-      color-scheme: light;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: #24231f;
-      background: #f6f4f0;
-      font-synthesis: none;
-      text-rendering: optimizeLegibility;
-    }
-
-    * { box-sizing: border-box; }
-    body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 2rem; }
-    main { width: min(100%, 760px); padding: clamp(2rem, 8vw, 5rem); border: 1px solid #e6e1d8; border-radius: 24px; background: #fffefa; box-shadow: 0 24px 70px #312c2010; }
-    .eyebrow { margin: 0 0 1rem; color: #746b5c; font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-    h1 { max-width: 12ch; margin: 0; font-size: clamp(2.5rem, 8vw, 5rem); letter-spacing: -.065em; line-height: .98; }
-    .intro { max-width: 48ch; margin: 1.5rem 0 0; color: #625e56; font-size: 1.1rem; line-height: 1.7; }
-    .rule { height: 1px; margin: 2rem 0; border: 0; background: #e6e1d8; }
-    h2 { margin: 0 0 .75rem; font-size: 1rem; }
-    code { padding: .18rem .4rem; border-radius: 5px; background: #f1eee8; font-size: .92em; }
-    .hint { margin: 0; color: #625e56; line-height: 1.7; }
-    footer { margin-top: 2.5rem; color: #8a8378; font-size: .85rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hillel Bazak — Illustrator</title>
+<meta name="description" content="Portfolio of Hillel Bazak, story illustrator.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#7fb6bc;--deep:#3a5356;--ink:#fff;--paper:#efebe4}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;font-weight:300;color:var(--ink);background:#0f1516;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.top{position:relative;container-type:inline-size;aspect-ratio:1304/3720;background:linear-gradient(180deg,var(--teal) 0%,#5d8b91 38%,var(--deep) 100%);overflow:hidden}
+.abs{--u:calc(100cqw/1304);position:absolute;left:var(--l);top:var(--t);width:var(--w);scroll-margin-top:0}
+.pic img{width:100%;height:auto}
+.t{line-height:1.12;font-size:calc(var(--fs,36)*var(--u))}
+.hi,.and{--fs:38;line-height:1.18}
+.name{--fs:104;line-height:1.02;font-weight:400}
+.big{--fs:112;line-height:.98;font-weight:400}
+.sub{--fs:38;line-height:1.18}.big-s{--fs:138;line-height:.92}
+.body{--fs:21;line-height:1.4}
+.body b{font-weight:600;font-size:1.4em}
+.menu{display:grid;grid-template-columns:auto auto;column-gap:calc(22*var(--u));row-gap:calc(42*var(--u));font-style:italic;font-size:calc(27*var(--u));opacity:.92}
+.menu a{text-decoration:none}.menu a:hover{text-decoration:underline}
+.gallery{position:relative;container-type:inline-size;aspect-ratio:1304/3420;background:var(--paper) url(images/paper.jpg) repeat-y top/100% auto;scroll-margin-top:0}
+.card{--u:calc(100cqw/1304);position:absolute;left:var(--l);top:var(--t);width:var(--w);border:0;background:none;padding:0;cursor:zoom-in;transition:transform .25s}
+.card:hover{transform:scale(1.025)}
+.card img{width:100%;height:auto}
+.card .door{position:absolute;left:8.7%;top:6.5%;width:82.5%;height:87%;object-fit:cover}
+.contact{background:linear-gradient(180deg,var(--deep) 0%,#243536 45%,#0f1516 100%);padding:clamp(56px,9vw,150px) 6% clamp(48px,7vw,110px);min-height:60vw}
+.contact-in{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,6vw,90px);align-items:start}
+.contact h2{font-weight:400;font-size:clamp(56px,7.7vw,112px);line-height:.98}
+.contact p{font-size:clamp(17px,1.9vw,24px);line-height:1.45;margin-top:1.1em;max-width:30ch}
+.ig{display:inline-block;margin-top:1.6em;padding:.7em 1.4em;border:1px solid rgba(255,255,255,.7);border-radius:999px;text-decoration:none;font-size:17px;transition:background .2s,color .2s}
+.ig:hover{background:#fff;color:#243536}
+form{display:grid;gap:14px}
+label{font-size:15px;font-style:italic;opacity:.85}
+input,textarea{width:100%;margin-top:6px;padding:13px 15px;border:1px solid rgba(255,255,255,.35);border-radius:14px;background:rgba(255,255,255,.08);color:#fff;font:inherit;font-weight:300}
+input::placeholder,textarea::placeholder{color:rgba(255,255,255,.5)}
+textarea{min-height:150px;resize:vertical}
+button.send{justify-self:start;padding:.8em 1.8em;border:0;border-radius:999px;background:var(--paper);color:#243536;font:inherit;font-weight:600;cursor:pointer}
+button.send:hover{background:#fff}
+.lb{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;background:rgba(15,21,22,.92);padding:4vh 4vw}
+.lb.on{display:flex}
+.lb img{max-height:92vh;max-width:92vw;width:auto;height:auto;border-radius:6px;box-shadow:0 10px 50px rgba(0,0,0,.5)}
+.lb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;width:46px;height:46px;border-radius:50%;font-size:26px;cursor:pointer}
+.lb .x{top:18px;right:18px}.lb .p{left:14px;top:50%}.lb .n{right:14px;top:50%}
+@media (max-width:800px){
+ .top{aspect-ratio:auto;display:flex;flex-direction:column;padding:48px 7vw 70px;gap:20px}
+ .abs{position:static;width:auto}
+ .t{font-size:var(--m,20px)}
+ .hi,.and{--m:26px}.name{--m:68px}.big,.big-s{--m:60px}.sub{--m:24px}.body{--m:17px;line-height:1.5}
+ .hi{order:1}.name{order:2}.and{order:3;align-self:flex-end;text-align:right}.menu{order:4;font-size:19px;margin:6px 0;column-gap:34px;row-gap:12px}
+ .hero-pic{order:5;margin:0 -7vw 30px 4vw}
+ .story-pic{order:6;width:78%}.story-h{order:7;text-align:right}.story-s{order:8;text-align:right}.story-b{order:9}
+ .heritage-pic{order:10;width:86%;align-self:flex-end;margin-top:46px}.heritage-h{order:11}.heritage-s{order:12}.heritage-b{order:13}
+ .story-pic{margin-left:-7vw}
+ .gallery{aspect-ratio:auto;columns:2;column-gap:12px;padding:22px 14px 40px;background-size:700px auto}
+ .card{position:relative;left:auto;top:auto;width:100%;display:block;margin:0 0 12px;break-inside:avoid;--u:1px}
+ .contact{min-height:0}.contact-in{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
 </head>
 <body>
-  <main>
-    <p class="eyebrow">A little corner of the web</p>
-    <h1>Your website starts here.</h1>
-    <p class="intro">This is a simple starter page. Replace this file with your own <code>index.html</code>, then add your pictures to the <code>images/</code> folder.</p>
-    <hr class="rule">
-    <section aria-labelledby="images-heading">
-      <h2 id="images-heading">Using your images</h2>
-      <p class="hint">For example, put <code>portrait.jpg</code> in <code>images/</code> and reference it in your HTML as <code>images/portrait.jpg</code>.</p>
-    </section>
-    <footer>Update the files in this repository to make this page yours.</footer>
-  </main>
+<header class="top" id="top">
+<div class="abs pic hero-pic" style="--l:35.583%;--t:1.344%;--w:64.417%" ><img src="images/hero.webp" alt="Ornate illustrated frame with a rabbit, a painter, a lantern and an acorn"></div>
+<div class="abs t hi" style="--l:4.141%;--t:4.677%;--w:23.006%" >Hi there!<br>my name is</div>
+<div class="abs t name" style="--l:8.436%;--t:7.204%;--w:42.945%" >Hillel<br>Bazak</div>
+<div class="abs t and" style="--l:15.031%;--t:13.656%;--w:23.006%" >and im an<br>illustrator</div>
+<nav class="abs menu" style="--l:7.975%;--t:17.742%;--w:29.141%" aria-label="Main"><a href="#story">my story</a><a href="#gallery">gallery</a><a href="#heritage">my heritage</a><a href="#contact">contact</a></nav>
+<div class="abs pic story-pic" style="--l:0.307%;--t:30.376%;--w:54.601%" ><img src="images/story.webp" alt="Illustrated figure climbing a spiral of Hebrew letters beneath a clock" loading="lazy"></div>
+<h2 class="abs t big story-h big-s" style="--l:65.184%;--t:33.333%;--w:33.742%" id="story">my<br>story</h2>
+<p class="abs t sub story-s" style="--l:55.982%;--t:39.892%;--w:25.307%" >living creative<br>life in an age<br>of uncertainty</p>
+<div class="abs t body story-b" style="--l:48.160%;--t:45.753%;--w:36.810%" ><b>For as long</b> as I can remember, creating, self-expression, and storytelling have been second nature to me, and I have grown to learn how effective and crucial these qualities are to the well-being of my environment, friends, and family. Among the variety of formats in which I have grown to express my creativity, I eventually fell in love with story illustration. Much like in writing, the details and composition in my illustrations are crafted carefully and<br><br>professionally to create a vivid, lifelike story.<br><br>I especially enjoy working with others and creative publishers in a way that enriches our lives and helps us grow along with the project.</div>
+<div class="abs pic heritage-pic" style="--l:48.773%;--t:55.484%;--w:43.558%" ><img src="images/heritage.webp" alt="Illustrated group of bearded figures in fur hats beneath a stained-glass window" loading="lazy"></div>
+<h2 class="abs t big heritage-h" style="--l:14.110%;--t:73.387%;--w:36.810%" id="heritage">my<br>heritage</h2>
+<p class="abs t sub heritage-s" style="--l:7.975%;--t:79.247%;--w:25.307%" >The way my<br>culture<br>influences and<br>betters my art</p>
+<div class="abs t body heritage-b" style="--l:3.834%;--t:85.269%;--w:36.043%" ><b>Judaism</b> has always been a great inspiration and truly the “soul” of my line of work. Coming from a tradition that values knowledge, aspiration, and the betterment of the world, it always finds its relevance in whatever project I’m working on—alongside the mystical and mysterious traditions that find their way into my work from time to time, giving it a magical, ethereal feel.</div>
+
+</header>
+<main>
+<section class="gallery" id="gallery" aria-label="Gallery">
+<button class="card" style="--l:69.479%;--t:1.871%;--w:19.632%" data-full="images/g1.webp" aria-label="Enlarge illustration 1"><img src="images/g1.webp" alt="Illustration 1 from the gallery" loading="lazy" width="414" height="558"></button>
+<button class="card" style="--l:38.650%;--t:1.754%;--w:28.834%" data-full="images/g2.webp" aria-label="Enlarge illustration 2"><img src="images/g2.webp" alt="Illustration 2 from the gallery" loading="lazy" width="606" height="831"></button>
+<button class="card" style="--l:18.405%;--t:1.696%;--w:18.405%" data-full="images/g3.webp" aria-label="Enlarge illustration 3"><img src="images/g3.webp" alt="Illustration 3 from the gallery" loading="lazy" width="385" height="838"></button>
+<button class="card" style="--l:3.067%;--t:1.696%;--w:14.724%" data-full="images/g4.webp" aria-label="Enlarge illustration 4"><img src="images/g4.webp" alt="Illustration 4 from the gallery" loading="lazy" width="307" height="417"></button>
+<button class="card" style="--l:69.632%;--t:12.398%;--w:19.325%" data-full="images/door.webp" aria-label="Enlarge illustration 5"><img class="bg" src="images/g6.webp" alt="" loading="lazy"><img class="door" src="images/door.webp" alt="Illustration of a boy with an eyepatch walking out of an arched doorway" loading="lazy" data-full="images/door.webp"></button>
+<button class="card" style="--l:3.067%;--t:9.357%;--w:14.724%" data-full="images/g5.webp" aria-label="Enlarge illustration 6"><img src="images/g5.webp" alt="Illustration 6 from the gallery" loading="lazy" width="307" height="417"></button>
+<button class="card" style="--l:38.957%;--t:17.544%;--w:28.221%" data-full="images/g7.webp" aria-label="Enlarge illustration 7"><img src="images/g7.webp" alt="Illustration 7 from the gallery" loading="lazy" width="595" height="628"></button>
+<button class="card" style="--l:3.834%;--t:17.368%;--w:33.742%" data-full="images/g8.webp" aria-label="Enlarge illustration 8"><img src="images/g8.webp" alt="Illustration 8 from the gallery" loading="lazy" width="699" height="1088"></button>
+<button class="card" style="--l:73.773%;--t:29.240%;--w:15.337%" data-full="images/g9.webp" aria-label="Enlarge illustration 9"><img src="images/g9.webp" alt="Illustration 9 from the gallery" loading="lazy" width="326" height="444"></button>
+<button class="card" style="--l:56.135%;--t:29.298%;--w:15.337%" data-full="images/g10.webp" aria-label="Enlarge illustration 10"><img src="images/g10.webp" alt="Illustration 10 from the gallery" loading="lazy" width="323" height="440"></button>
+<button class="card" style="--l:38.957%;--t:29.298%;--w:15.337%" data-full="images/g11.webp" aria-label="Enlarge illustration 11"><img src="images/g11.webp" alt="Illustration 11 from the gallery" loading="lazy" width="325" height="443"></button>
+<button class="card" style="--l:55.982%;--t:37.836%;--w:33.129%" data-full="images/g12.webp" aria-label="Enlarge illustration 12"><img src="images/g12.webp" alt="Illustration 12 from the gallery" loading="lazy" width="694" height="895"></button>
+<button class="card" style="--l:36.043%;--t:38.129%;--w:17.178%" data-full="images/g13.webp" aria-label="Enlarge illustration 13"><img src="images/g13.webp" alt="Illustration 13 from the gallery" loading="lazy" width="359" height="605"></button>
+<button class="card" style="--l:4.448%;--t:38.129%;--w:28.834%" data-full="images/g14.webp" aria-label="Enlarge illustration 14"><img src="images/g14.webp" alt="Illustration 14 from the gallery" loading="lazy" width="608" height="600"></button>
+<button class="card" style="--l:56.442%;--t:54.971%;--w:32.515%" data-full="images/g15.webp" aria-label="Enlarge illustration 15"><img src="images/g15.webp" alt="Illustration 15 from the gallery" loading="lazy" width="675" height="652"></button>
+<button class="card" style="--l:4.294%;--t:50.058%;--w:49.080%" data-full="images/g16.webp" aria-label="Enlarge illustration 16"><img src="images/g16.webp" alt="Illustration 16 from the gallery" loading="lazy" width="1024" height="1692"></button>
+<button class="card" style="--l:56.442%;--t:67.719%;--w:32.515%" data-full="images/g17.webp" aria-label="Enlarge illustration 17"><img src="images/g17.webp" alt="Illustration 17 from the gallery" loading="lazy" width="675" height="638"></button>
+<button class="card" style="--l:55.982%;--t:80.585%;--w:31.902%" data-full="images/g18.webp" aria-label="Enlarge illustration 18"><img src="images/g18.webp" alt="Illustration 18 from the gallery" loading="lazy" width="666" height="852"></button>
+<button class="card" style="--l:30.521%;--t:81.988%;--w:23.313%" data-full="images/g19.webp" aria-label="Enlarge illustration 19"><img src="images/g19.webp" alt="Illustration 19 from the gallery" loading="lazy" width="488" height="379"></button>
+<button class="card" style="--l:4.294%;--t:81.988%;--w:23.926%" data-full="images/g20.webp" aria-label="Enlarge illustration 20"><img src="images/g20.webp" alt="Illustration 20 from the gallery" loading="lazy" width="502" height="777"></button>
+<button class="card" style="--l:30.368%;--t:89.064%;--w:23.926%" data-full="images/g21.webp" aria-label="Enlarge illustration 21"><img src="images/g21.webp" alt="Illustration 21 from the gallery" loading="lazy" width="498" height="386"></button>
+
+</section>
+<section class="contact" id="contact">
+<div class="contact-in">
+<div><h2>contact</h2><p>Have a project, a story to illustrate, or just want to say hi? I’d love to hear from you.</p>
+<a class="ig" href="https://www.instagram.com/hillel_bazak/" target="_blank" rel="noopener">Instagram · @Hillel_Bazak</a></div>
+<form id="f">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Your email<input type="email" name="email" required autocomplete="email"></label>
+<label>Message<textarea name="msg" required></textarea></label>
+<button class="send" type="submit">Send email</button>
+</form>
+</div>
+</section>
+</main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged illustration"><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><img alt=""><button class="n" aria-label="Next">›</button></div>
+<script>
+(function(){
+var cards=[].slice.call(document.querySelectorAll('.card')),lb=document.getElementById('lb'),im=lb.querySelector('img'),i=0,last;
+function show(n){i=(n+cards.length)%cards.length;im.src=cards[i].dataset.full;im.alt=cards[i].getAttribute('aria-label').replace('Enlarge','')}
+function open(n){last=document.activeElement;show(n);lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus()}
+function close(){lb.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
+cards.forEach(function(c,n){c.addEventListener('click',function(){open(n)})});
+lb.querySelector('.x').onclick=close;lb.querySelector('.p').onclick=function(e){e.stopPropagation();show(i-1)};lb.querySelector('.n').onclick=function(e){e.stopPropagation();show(i+1)};
+lb.addEventListener('click',function(e){if(e.target===lb)close()});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)});
+var sx=0;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>60)show(d<0?i+1:i-1)});
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target;
+var body='Hi Hillel,\n\n'+f.msg.value+'\n\n— '+f.name.value+' ('+f.email.value+')';
+location.href='mailto:hillelbazak@gmail.com?subject='+encodeURIComponent('Message from '+f.name.value+' (website)')+'&body='+encodeURIComponent(body)});
+})();
+</script>
 </body>
 </html>
