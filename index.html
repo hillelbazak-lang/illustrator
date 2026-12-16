@@ -15,20 +15,21 @@ body{font-family:Inter,system-ui,sans-serif;font-weight:300;color:var(--ink);bac
 img{display:block;max-width:100%}
 a{color:inherit}
 :focus-visible{outline:2px solid #fff;outline-offset:3px}
-.top{position:relative;container-type:inline-size;aspect-ratio:1304/3720;background:linear-gradient(180deg,var(--teal) 0%,#5d8b91 38%,var(--deep) 100%);overflow:hidden}
-.abs{--u:calc(100cqw/1304);position:absolute;left:var(--l);top:var(--t);width:var(--w);scroll-margin-top:0}
+.top{position:relative;container-type:inline-size;aspect-ratio:1200/3656;background:linear-gradient(180deg,var(--teal) 0%,#5d8b91 38%,var(--deep) 100%);overflow:hidden}
+.abs{--u:calc(100cqw/1200);position:absolute;left:var(--l);top:var(--t);width:var(--w);scroll-margin-top:0}
 .pic img{width:100%;height:auto}
 .t{line-height:1.12;font-size:calc(var(--fs,36)*var(--u))}
+.hi,.name,.and,.big,.sub{text-shadow:0 calc(5*var(--u)) calc(12*var(--u)) rgba(0,0,0,.38)}
 .hi,.and{--fs:38;line-height:1.18}
 .name{--fs:104;line-height:1.02;font-weight:400}
 .big{--fs:112;line-height:.98;font-weight:400}
 .sub{--fs:38;line-height:1.18}.big-s{--fs:138;line-height:.92}
-.body{--fs:21;line-height:1.4}
+.body{--fs:22;line-height:1.4}
 .body b{font-weight:600;font-size:1.4em}
-.menu{display:grid;grid-template-columns:auto auto;column-gap:calc(22*var(--u));row-gap:calc(42*var(--u));font-style:italic;font-size:calc(27*var(--u));opacity:.92}
-.menu a{text-decoration:none}.menu a:hover{text-decoration:underline}
-.gallery{position:relative;container-type:inline-size;aspect-ratio:1304/3420;background:var(--paper) url(images/paper.jpg) repeat-y top/100% auto;scroll-margin-top:0}
-.card{--u:calc(100cqw/1304);position:absolute;left:var(--l);top:var(--t);width:var(--w);border:0;background:none;padding:0;cursor:zoom-in;transition:transform .25s}
+.menu{display:grid;grid-template-columns:auto auto;column-gap:calc(40*var(--u));row-gap:calc(22*var(--u));font-style:italic;font-size:calc(25*var(--u));opacity:.92}
+.menu a{text-decoration:none;text-align:center}.menu a:hover{text-decoration:underline}
+.gallery{position:relative;container-type:inline-size;aspect-ratio:1200/3400;background:var(--paper) url(images/paper.jpg) repeat-y top/100% auto;scroll-margin-top:0}
+.card{--u:calc(100cqw/1200);position:absolute;left:var(--l);top:var(--t);width:var(--w);border:0;background:none;padding:0;cursor:zoom-in;transition:transform .25s}
 .card:hover{transform:scale(1.025)}
 .card img{width:100%;height:auto}
 .card .door{position:absolute;left:8.7%;top:6.5%;width:82.5%;height:87%;object-fit:cover}
@@ -51,15 +52,16 @@ button.send:hover{background:#fff}
 .lb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;width:46px;height:46px;border-radius:50%;font-size:26px;cursor:pointer}
 .lb .x{top:18px;right:18px}.lb .p{left:14px;top:50%}.lb .n{right:14px;top:50%}
 @media (max-width:800px){
- .top{aspect-ratio:auto;display:flex;flex-direction:column;padding:48px 7vw 70px;gap:20px}
+ .top{aspect-ratio:auto;display:flex;flex-direction:column;padding:40px 7vw 50px;gap:10px}
+ .hi,.name,.and,.big,.sub{text-shadow:0 2px 8px rgba(0,0,0,.38)}
  .abs{position:static;width:auto}
  .t{font-size:var(--m,20px)}
  .hi,.and{--m:26px}.name{--m:68px}.big,.big-s{--m:60px}.sub{--m:24px}.body{--m:17px;line-height:1.5}
  .hi{order:1}.name{order:2}.and{order:3;align-self:flex-end;text-align:right}.menu{order:4;font-size:19px;margin:6px 0;column-gap:34px;row-gap:12px}
- .hero-pic{order:5;margin:0 -7vw 30px 4vw}
+ .hero-pic{order:5;margin:-6px -7vw -7vw -4vw}
  .story-pic{order:6;width:78%}.story-h{order:7;text-align:right}.story-s{order:8;text-align:right}.story-b{order:9}
- .heritage-pic{order:10;width:86%;align-self:flex-end;margin-top:46px}.heritage-h{order:11}.heritage-s{order:12}.heritage-b{order:13}
- .story-pic{margin-left:-7vw}
+ .heritage-pic{order:10;width:86%;align-self:flex-end;margin-top:-6vw}.heritage-h{order:11}.heritage-s{order:12}.heritage-b{order:13}
+ .story-pic{margin-left:-7vw;margin-top:0}
  .gallery{aspect-ratio:auto;columns:2;column-gap:12px;padding:22px 14px 40px;background-size:700px auto}
  .card{position:relative;left:auto;top:auto;width:100%;display:block;margin:0 0 12px;break-inside:avoid;--u:1px}
  .contact{min-height:0}.contact-in{grid-template-columns:1fr}
@@ -69,44 +71,44 @@ button.send:hover{background:#fff}
 </head>
 <body>
 <header class="top" id="top">
-<div class="abs pic hero-pic" style="--l:35.583%;--t:1.344%;--w:64.417%" ><img src="images/hero.webp" alt="Ornate illustrated frame with a rabbit, a painter, a lantern and an acorn"></div>
-<div class="abs t hi" style="--l:4.141%;--t:4.677%;--w:23.006%" >Hi there!<br>my name is</div>
-<div class="abs t name" style="--l:8.436%;--t:7.204%;--w:42.945%" >Hillel<br>Bazak</div>
-<div class="abs t and" style="--l:15.031%;--t:13.656%;--w:23.006%" >and im an<br>illustrator</div>
-<nav class="abs menu" style="--l:7.975%;--t:17.742%;--w:29.141%" aria-label="Main"><a href="#story">my story</a><a href="#gallery">gallery</a><a href="#heritage">my heritage</a><a href="#contact">contact</a></nav>
-<div class="abs pic story-pic" style="--l:0.307%;--t:30.376%;--w:54.601%" ><img src="images/story.webp" alt="Illustrated figure climbing a spiral of Hebrew letters beneath a clock" loading="lazy"></div>
-<h2 class="abs t big story-h big-s" style="--l:65.184%;--t:33.333%;--w:33.742%" id="story">my<br>story</h2>
-<p class="abs t sub story-s" style="--l:55.982%;--t:39.892%;--w:25.307%" >living creative<br>life in an age<br>of uncertainty</p>
-<div class="abs t body story-b" style="--l:48.160%;--t:45.753%;--w:36.810%" ><b>For as long</b> as I can remember, creating, self-expression, and storytelling have been second nature to me, and I have grown to learn how effective and crucial these qualities are to the well-being of my environment, friends, and family. Among the variety of formats in which I have grown to express my creativity, I eventually fell in love with story illustration. Much like in writing, the details and composition in my illustrations are crafted carefully and<br><br>professionally to create a vivid, lifelike story.<br><br>I especially enjoy working with others and creative publishers in a way that enriches our lives and helps us grow along with the project.</div>
-<div class="abs pic heritage-pic" style="--l:48.773%;--t:55.484%;--w:43.558%" ><img src="images/heritage.webp" alt="Illustrated group of bearded figures in fur hats beneath a stained-glass window" loading="lazy"></div>
-<h2 class="abs t big heritage-h" style="--l:14.110%;--t:73.387%;--w:36.810%" id="heritage">my<br>heritage</h2>
-<p class="abs t sub heritage-s" style="--l:7.975%;--t:79.247%;--w:25.307%" >The way my<br>culture<br>influences and<br>betters my art</p>
-<div class="abs t body heritage-b" style="--l:3.834%;--t:85.269%;--w:36.043%" ><b>Judaism</b> has always been a great inspiration and truly the “soul” of my line of work. Coming from a tradition that values knowledge, aspiration, and the betterment of the world, it always finds its relevance in whatever project I’m working on—alongside the mystical and mysterious traditions that find their way into my work from time to time, giving it a magical, ethereal feel.</div>
+<div class="abs pic hero-pic" style="--l:38.417%;--t:-1.149%;--w:70.000%" ><img src="images/hero.webp" alt="Ornate illustrated frame with a rabbit, a painter, a lantern and an acorn"></div>
+<div class="abs t hi" style="--l:4.000%;--t:1.532%;--w:25.000%" >Hi there!<br>my name is</div>
+<div class="abs t name" style="--l:9.167%;--t:4.103%;--w:46.667%" >Hillel<br>Bazak</div>
+<div class="abs t and" style="--l:18.167%;--t:10.777%;--w:25.000%" >and im an<br>illustrator</div>
+<nav class="abs menu" style="--l:5.917%;--t:14.633%;--w:31.667%" aria-label="Main"><a href="#story">my story</a><a href="#gallery">gallery</a><a href="#heritage">my heritage</a><a href="#contact">contact</a></nav>
+<div class="abs pic story-pic" style="--l:0.000%;--t:28.993%;--w:59.750%" ><img src="images/story.webp" alt="Illustrated figure climbing a spiral of Hebrew letters beneath a clock" loading="lazy"></div>
+<h2 class="abs t big story-h big-s" style="--l:70.250%;--t:31.455%;--w:36.667%" id="story">My<br>Story</h2>
+<p class="abs t sub story-s" style="--l:60.333%;--t:38.786%;--w:27.500%" >living creative<br>life in an age<br>of uncertainty</p>
+<div class="abs t body story-b" style="--l:52.167%;--t:44.803%;--w:40.000%" ><b>For as long</b> as I can remember, creating, self-expression, and storytelling have been second nature to me, and I have grown to learn how effective and crucial these qualities are to the well-being of my environment, friends, and family. Among the variety of formats in which I have grown to express my creativity, I eventually fell in love with story illustration. Much like in writing, the details and composition in my illustrations are crafted carefully and<br><br>professionally to create a vivid, lifelike story.<br><br>I especially enjoy working with others and creative publishers in a way that enriches our lives and helps us grow along with the project.</div>
+<div class="abs pic heritage-pic" style="--l:52.833%;--t:54.814%;--w:47.167%" ><img src="images/heritage.webp" alt="Illustrated group of bearded figures in fur hats beneath a stained-glass window" loading="lazy"></div>
+<h2 class="abs t big heritage-h" style="--l:15.083%;--t:72.101%;--w:40.000%" id="heritage">My<br>Heritage</h2>
+<p class="abs t sub heritage-s" style="--l:8.333%;--t:78.282%;--w:27.500%" >The way my<br>culture<br>influences and<br>betters my art</p>
+<div class="abs t body heritage-b" style="--l:4.000%;--t:85.066%;--w:39.167%" ><b>Judaism</b> has always been a great inspiration and truly the “soul” of my line of work. Coming from a tradition that values knowledge, aspiration, and the betterment of the world, it always finds its relevance in whatever project I’m working on—alongside the mystical and mysterious traditions that find their way into my work from time to time, giving it a magical, ethereal feel.</div>
 
 </header>
 <main>
 <section class="gallery" id="gallery" aria-label="Gallery">
-<button class="card" style="--l:69.479%;--t:1.871%;--w:19.632%" data-full="images/g1.webp" aria-label="Enlarge illustration 1"><img src="images/g1.webp" alt="Illustration 1 from the gallery" loading="lazy" width="414" height="558"></button>
-<button class="card" style="--l:38.650%;--t:1.754%;--w:28.834%" data-full="images/g2.webp" aria-label="Enlarge illustration 2"><img src="images/g2.webp" alt="Illustration 2 from the gallery" loading="lazy" width="606" height="831"></button>
-<button class="card" style="--l:18.405%;--t:1.696%;--w:18.405%" data-full="images/g3.webp" aria-label="Enlarge illustration 3"><img src="images/g3.webp" alt="Illustration 3 from the gallery" loading="lazy" width="385" height="838"></button>
-<button class="card" style="--l:3.067%;--t:1.696%;--w:14.724%" data-full="images/g4.webp" aria-label="Enlarge illustration 4"><img src="images/g4.webp" alt="Illustration 4 from the gallery" loading="lazy" width="307" height="417"></button>
-<button class="card" style="--l:69.632%;--t:12.398%;--w:19.325%" data-full="images/door.webp" aria-label="Enlarge illustration 5"><img class="bg" src="images/g6.webp" alt="" loading="lazy"><img class="door" src="images/door.webp" alt="Illustration of a boy with an eyepatch walking out of an arched doorway" loading="lazy" data-full="images/door.webp"></button>
-<button class="card" style="--l:3.067%;--t:9.357%;--w:14.724%" data-full="images/g5.webp" aria-label="Enlarge illustration 6"><img src="images/g5.webp" alt="Illustration 6 from the gallery" loading="lazy" width="307" height="417"></button>
-<button class="card" style="--l:38.957%;--t:17.544%;--w:28.221%" data-full="images/g7.webp" aria-label="Enlarge illustration 7"><img src="images/g7.webp" alt="Illustration 7 from the gallery" loading="lazy" width="595" height="628"></button>
-<button class="card" style="--l:3.834%;--t:17.368%;--w:33.742%" data-full="images/g8.webp" aria-label="Enlarge illustration 8"><img src="images/g8.webp" alt="Illustration 8 from the gallery" loading="lazy" width="699" height="1088"></button>
-<button class="card" style="--l:73.773%;--t:29.240%;--w:15.337%" data-full="images/g9.webp" aria-label="Enlarge illustration 9"><img src="images/g9.webp" alt="Illustration 9 from the gallery" loading="lazy" width="326" height="444"></button>
-<button class="card" style="--l:56.135%;--t:29.298%;--w:15.337%" data-full="images/g10.webp" aria-label="Enlarge illustration 10"><img src="images/g10.webp" alt="Illustration 10 from the gallery" loading="lazy" width="323" height="440"></button>
-<button class="card" style="--l:38.957%;--t:29.298%;--w:15.337%" data-full="images/g11.webp" aria-label="Enlarge illustration 11"><img src="images/g11.webp" alt="Illustration 11 from the gallery" loading="lazy" width="325" height="443"></button>
-<button class="card" style="--l:55.982%;--t:37.836%;--w:33.129%" data-full="images/g12.webp" aria-label="Enlarge illustration 12"><img src="images/g12.webp" alt="Illustration 12 from the gallery" loading="lazy" width="694" height="895"></button>
-<button class="card" style="--l:36.043%;--t:38.129%;--w:17.178%" data-full="images/g13.webp" aria-label="Enlarge illustration 13"><img src="images/g13.webp" alt="Illustration 13 from the gallery" loading="lazy" width="359" height="605"></button>
-<button class="card" style="--l:4.448%;--t:38.129%;--w:28.834%" data-full="images/g14.webp" aria-label="Enlarge illustration 14"><img src="images/g14.webp" alt="Illustration 14 from the gallery" loading="lazy" width="608" height="600"></button>
-<button class="card" style="--l:56.442%;--t:54.971%;--w:32.515%" data-full="images/g15.webp" aria-label="Enlarge illustration 15"><img src="images/g15.webp" alt="Illustration 15 from the gallery" loading="lazy" width="675" height="652"></button>
-<button class="card" style="--l:4.294%;--t:50.058%;--w:49.080%" data-full="images/g16.webp" aria-label="Enlarge illustration 16"><img src="images/g16.webp" alt="Illustration 16 from the gallery" loading="lazy" width="1024" height="1692"></button>
-<button class="card" style="--l:56.442%;--t:67.719%;--w:32.515%" data-full="images/g17.webp" aria-label="Enlarge illustration 17"><img src="images/g17.webp" alt="Illustration 17 from the gallery" loading="lazy" width="675" height="638"></button>
-<button class="card" style="--l:55.982%;--t:80.585%;--w:31.902%" data-full="images/g18.webp" aria-label="Enlarge illustration 18"><img src="images/g18.webp" alt="Illustration 18 from the gallery" loading="lazy" width="666" height="852"></button>
-<button class="card" style="--l:30.521%;--t:81.988%;--w:23.313%" data-full="images/g19.webp" aria-label="Enlarge illustration 19"><img src="images/g19.webp" alt="Illustration 19 from the gallery" loading="lazy" width="488" height="379"></button>
-<button class="card" style="--l:4.294%;--t:81.988%;--w:23.926%" data-full="images/g20.webp" aria-label="Enlarge illustration 20"><img src="images/g20.webp" alt="Illustration 20 from the gallery" loading="lazy" width="502" height="777"></button>
-<button class="card" style="--l:30.368%;--t:89.064%;--w:23.926%" data-full="images/g21.webp" aria-label="Enlarge illustration 21"><img src="images/g21.webp" alt="Illustration 21 from the gallery" loading="lazy" width="498" height="386"></button>
+<button class="card" style="--l:75.000%;--t:1.765%;--w:21.750%" data-full="images/g1.webp" aria-label="Enlarge illustration 1"><img src="images/g1.webp" alt="Illustration 1 from the gallery" loading="lazy" width="414" height="558"></button>
+<button class="card" style="--l:41.667%;--t:1.706%;--w:31.583%" data-full="images/g2.webp" aria-label="Enlarge illustration 2"><img src="images/g2.webp" alt="Illustration 2 from the gallery" loading="lazy" width="606" height="831"></button>
+<button class="card" style="--l:19.667%;--t:1.706%;--w:20.000%" data-full="images/g3.webp" aria-label="Enlarge illustration 3"><img src="images/g3.webp" alt="Illustration 3 from the gallery" loading="lazy" width="385" height="838"></button>
+<button class="card" style="--l:3.167%;--t:1.706%;--w:15.917%" data-full="images/g4.webp" aria-label="Enlarge illustration 4"><img src="images/g4.webp" alt="Illustration 4 from the gallery" loading="lazy" width="307" height="417"></button>
+<button class="card" style="--l:75.417%;--t:12.471%;--w:21.000%" data-full="images/door.webp" aria-label="Enlarge illustration 5"><img class="bg" src="images/g6.webp" alt="" loading="lazy"><img class="door" src="images/door.webp" alt="Illustration of a boy with an eyepatch walking out of an arched doorway" loading="lazy"></button>
+<button class="card" style="--l:3.167%;--t:9.412%;--w:15.917%" data-full="images/g5.webp" aria-label="Enlarge illustration 6"><img src="images/g5.webp" alt="Illustration 6 from the gallery" loading="lazy" width="307" height="417"></button>
+<button class="card" style="--l:42.000%;--t:17.529%;--w:31.000%" data-full="images/g7.webp" aria-label="Enlarge illustration 7"><img src="images/g7.webp" alt="Illustration 7 from the gallery" loading="lazy" width="595" height="628"></button>
+<button class="card" style="--l:4.000%;--t:17.529%;--w:36.500%" data-full="images/g8.webp" aria-label="Enlarge illustration 8"><img src="images/g8.webp" alt="Illustration 8 from the gallery" loading="lazy" width="699" height="1088"></button>
+<button class="card" style="--l:79.833%;--t:29.412%;--w:16.833%" data-full="images/g9.webp" aria-label="Enlarge illustration 9"><img src="images/g9.webp" alt="Illustration 9 from the gallery" loading="lazy" width="326" height="444"></button>
+<button class="card" style="--l:60.667%;--t:29.412%;--w:16.833%" data-full="images/g10.webp" aria-label="Enlarge illustration 10"><img src="images/g10.webp" alt="Illustration 10 from the gallery" loading="lazy" width="323" height="440"></button>
+<button class="card" style="--l:42.000%;--t:29.471%;--w:16.833%" data-full="images/g11.webp" aria-label="Enlarge illustration 11"><img src="images/g11.webp" alt="Illustration 11 from the gallery" loading="lazy" width="325" height="443"></button>
+<button class="card" style="--l:60.500%;--t:38.059%;--w:36.250%" data-full="images/g12.webp" aria-label="Enlarge illustration 12"><img src="images/g12.webp" alt="Illustration 12 from the gallery" loading="lazy" width="694" height="895"></button>
+<button class="card" style="--l:38.833%;--t:38.235%;--w:18.833%" data-full="images/g13.webp" aria-label="Enlarge illustration 13"><img src="images/g13.webp" alt="Illustration 13 from the gallery" loading="lazy" width="359" height="605"></button>
+<button class="card" style="--l:4.500%;--t:38.353%;--w:31.583%" data-full="images/g14.webp" aria-label="Enlarge illustration 14"><img src="images/g14.webp" alt="Illustration 14 from the gallery" loading="lazy" width="608" height="600"></button>
+<button class="card" style="--l:61.167%;--t:55.353%;--w:35.000%" data-full="images/g15.webp" aria-label="Enlarge illustration 15"><img src="images/g15.webp" alt="Illustration 15 from the gallery" loading="lazy" width="675" height="652"></button>
+<button class="card" style="--l:4.333%;--t:50.353%;--w:53.333%" data-full="images/g16.webp" aria-label="Enlarge illustration 16"><img src="images/g16.webp" alt="Illustration 16 from the gallery" loading="lazy" width="1024" height="1692"></button>
+<button class="card" style="--l:61.167%;--t:68.176%;--w:35.000%" data-full="images/g17.webp" aria-label="Enlarge illustration 17"><img src="images/g17.webp" alt="Illustration 17 from the gallery" loading="lazy" width="675" height="638"></button>
+<button class="card" style="--l:60.667%;--t:81.059%;--w:34.750%" data-full="images/g18.webp" aria-label="Enlarge illustration 18"><img src="images/g18.webp" alt="Illustration 18 from the gallery" loading="lazy" width="666" height="852"></button>
+<button class="card" style="--l:32.833%;--t:82.471%;--w:25.417%" data-full="images/g21.webp" aria-label="Enlarge illustration 19"><img src="images/g21.webp" alt="Illustration 19 from the gallery" loading="lazy" width="498" height="386"></button>
+<button class="card" style="--l:4.500%;--t:82.471%;--w:26.083%" data-full="images/g20.webp" aria-label="Enlarge illustration 20"><img src="images/g20.webp" alt="Illustration 20 from the gallery" loading="lazy" width="502" height="777"></button>
+<button class="card" style="--l:32.833%;--t:89.588%;--w:25.833%" data-full="images/g19.webp" aria-label="Enlarge illustration 21"><img src="images/g19.webp" alt="Illustration 21 from the gallery" loading="lazy" width="488" height="379"></button>
 
 </section>
 <section class="contact" id="contact">
