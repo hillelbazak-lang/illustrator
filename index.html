@@ -18,6 +18,8 @@ a{color:inherit}
 .top{position:relative;container-type:inline-size;aspect-ratio:1200/3656;background:linear-gradient(180deg,var(--teal) 0%,#5d8b91 38%,var(--deep) 100%);overflow:hidden}
 .abs{--u:calc(100cqw/1200);position:absolute;left:var(--l);top:var(--t);width:var(--w);scroll-margin-top:0}
 .pic img{width:100%;height:auto}
+.mb,.fnav{display:none}
+.name span{display:block}
 .t{line-height:1.12;font-size:calc(var(--fs,36)*var(--u))}
 .hi,.name,.and,.big,.sub{text-shadow:0 calc(5*var(--u)) calc(12*var(--u)) rgba(0,0,0,.38)}
 .hi,.and{--fs:38;line-height:1.18}
@@ -51,19 +53,25 @@ button.send:hover{background:#fff}
 .lb img{max-height:92vh;max-width:92vw;width:auto;height:auto;border-radius:6px;box-shadow:0 10px 50px rgba(0,0,0,.5)}
 .lb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;width:46px;height:46px;border-radius:50%;font-size:26px;cursor:pointer}
 .lb .x{top:18px;right:18px}.lb .p{left:14px;top:50%}.lb .n{right:14px;top:50%}
-@media (max-width:800px){
- .top{aspect-ratio:auto;display:flex;flex-direction:column;padding:40px 7vw 50px;gap:10px}
- .hi,.name,.and,.big,.sub{text-shadow:0 2px 8px rgba(0,0,0,.38)}
- .abs{position:static;width:auto}
- .t{font-size:var(--m,20px)}
- .hi,.and{--m:26px}.name{--m:68px}.big,.big-s{--m:60px}.sub{--m:24px}.body{--m:16.5px;line-height:1.45}
- .hi{order:1}.name{order:2}.and{order:3;align-self:flex-end;text-align:right}.menu{order:4;font-size:19px;margin:6px 0;column-gap:34px;row-gap:12px}
- 
- .pic{overflow:hidden}.pic img{margin-top:calc(var(--tt)*-1);margin-bottom:calc(var(--tb)*-1)}
- .hero-pic{order:5;margin:6px -7vw 4px -3vw}
- .story-pic{order:6;width:84%}.story-h{order:7;text-align:right}.story-s{order:8;text-align:right}.story-b{order:9}
- .heritage-pic{order:10;width:92%;align-self:flex-end;margin-top:6px}.heritage-h{order:11}.heritage-s{order:12}.heritage-b{order:13}
- .story-pic{margin-left:-7vw;margin-top:0}
+ @media (max-width:800px){
+ .dk{display:none}.mb{display:block}
+ .top{aspect-ratio:753/5666;background:linear-gradient(180deg,#7fb5bb 0%,#3b5457 53%,#3a5356 100%)}
+ .abs{--u:calc(100cqw/753);left:var(--ml);top:var(--mt);width:var(--mw)}
+ .t{font-size:calc(var(--mf,36)*var(--u));line-height:calc(var(--mlh,44)*var(--u));white-space:nowrap;z-index:2}
+ .pic{z-index:1}.pic img{margin:0}.hero-pic{z-index:3}.menu{z-index:4}.hero-pic img{width:111.3%;max-width:none}
+ .hi{--mf:64;--mlh:75}.and{--mf:64;--mlh:79}
+ .name{white-space:nowrap}.name .n1{font-size:calc(215*var(--u));line-height:calc(215*var(--u))}.name .n2{font-size:calc(165*var(--u));line-height:calc(165*var(--u));margin-top:calc(-25.6*var(--u))}
+ .story-h{--mf:217;--mlh:156}.heritage-h{--mf:180;--mlh:168}
+ .story-s{--mf:60;--mlh:79}.msub{--mf:64;--mlh:79.5}
+ .story-b1,.story-b2{--mf:36.5;--mlh:44}.story-b3{--mf:37;--mlh:44}.heritage-b2{--mf:36.4;--mlh:44}
+ .mbody b{font-size:calc(65*var(--u));font-weight:700}.heritage-b2 b{font-size:calc(62*var(--u));margin:0 calc(14*var(--u)) 0 calc(15*var(--u))}
+ .story-b2 .dot{font-size:calc(52*var(--u));line-height:0}
+ .menu{display:grid;grid-template-columns:calc(330*var(--u)) calc(230*var(--u));grid-auto-rows:calc(68*var(--u));padding:calc(20*var(--u)) 0 0;height:calc(188*var(--u));column-gap:0;row-gap:0;font-size:calc(50*var(--u));text-align:center;border-radius:calc(44*var(--u));background:rgba(66,98,102,.92);box-shadow:0 calc(7*var(--u)) calc(10*var(--u)) rgba(0,0,0,.4),inset 0 calc(-3*var(--u)) calc(3*var(--u)) rgba(0,0,0,.22);line-height:calc(68*var(--u));opacity:1;z-index:3}
+ .menu a{display:block}
+ .abs[id]{scroll-margin-top:50px}
+ .fnav{display:flex;gap:6px;position:fixed;top:10px;left:50%;transform:translate(-50%,-90px);opacity:0;pointer-events:none;padding:9px 16px;border-radius:24px;background:rgba(58,84,86,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 6px 16px rgba(0,0,0,.35);font-size:14px;font-style:italic;white-space:nowrap;z-index:40;transition:transform .3s,opacity .3s;font-weight:300}
+ .fnav a{text-decoration:none;padding:2px 9px}
+ .fnav.on{transform:translate(-50%,0);opacity:1;pointer-events:auto}
  .gallery{aspect-ratio:auto;columns:2;column-gap:12px;padding:22px 14px 40px;background-size:700px auto}
  .card{position:relative;left:auto;top:auto;width:100%;display:block;margin:0 0 12px;break-inside:avoid;--u:1px}
  .contact{min-height:0}.contact-in{grid-template-columns:1fr}
@@ -73,21 +81,27 @@ button.send:hover{background:#fff}
 </head>
 <body>
 <header class="top" id="top">
-<div class="abs pic hero-pic" style="--l:38.417%;--t:-1.149%;--w:70.000%;--tt:9.34%;--tb:18.47%" ><img src="images/hero.webp" alt="Ornate illustrated frame with a rabbit, a painter, a lantern and an acorn"></div>
-<div class="abs t hi" style="--l:4.000%;--t:1.532%;--w:25.000%" >Hi there!<br>my name is</div>
-<div class="abs t name" style="--l:9.167%;--t:4.103%;--w:46.667%" >Hillel<br>Bazak</div>
-<div class="abs t and" style="--l:18.167%;--t:10.777%;--w:25.000%" >and i'm an<br>illustrator</div>
-<nav class="abs menu" style="--l:5.917%;--t:14.633%;--w:31.667%" aria-label="Main"><a href="#story">my story</a><a href="#gallery">gallery</a><a href="#heritage">my heritage</a><a href="#contact">contact</a></nav>
-<div class="abs pic story-pic" style="--l:0.000%;--t:28.993%;--w:59.750%;--tt:6.73%;--tb:4.46%" ><img src="images/story.webp" alt="Illustrated figure climbing a spiral of Hebrew letters beneath a clock" loading="lazy"></div>
-<h2 class="abs t big story-h big-s" style="--l:70.250%;--t:31.455%;--w:36.667%" id="story">My<br>Story</h2>
-<p class="abs t sub story-s" style="--l:60.333%;--t:38.786%;--w:27.500%" >living a creative<br>life in an age<br>of uncertainty</p>
-<div class="abs t body story-b" style="--l:52.167%;--t:44.803%;--w:40.000%" ><b>For as long</b> as I can remember, creating, self-expression, and storytelling have been second nature to me, and I have grown to learn how effective and crucial these qualities are to the well-being of my environment, friends, and family. Among the variety of formats in which I have grown to express my creativity, I eventually fell in love with story illustration. Much like in writing, the details and composition in my illustrations are crafted carefully and<br><br>professionally to create a vivid, lifelike story.<br><br>I especially enjoy working with others and creative publishers in a way that enriches our lives and helps us grow along with the project.</div>
-<div class="abs pic heritage-pic" style="--l:52.833%;--t:54.814%;--w:47.167%;--tt:81.9%;--tb:0.0%" ><img src="images/heritage.webp" alt="Illustrated group of bearded figures in fur hats beneath a stained-glass window" loading="lazy"></div>
-<h2 class="abs t big heritage-h" style="--l:15.083%;--t:72.101%;--w:40.000%" id="heritage">My<br>Heritage</h2>
-<p class="abs t sub heritage-s" style="--l:8.333%;--t:78.282%;--w:27.500%" >The way my<br>culture<br>influences and<br>betters my art</p>
-<div class="abs t body heritage-b" style="--l:4.000%;--t:85.066%;--w:39.167%" ><b>Judaism</b> has always been a great inspiration and truly the “soul” of my line of work. Coming from a tradition that values knowledge, aspiration, and the betterment of the world, it always finds its relevance in whatever project I’m working on—alongside the mystical and mysterious traditions that find their way into my work from time to time, giving it a magical, ethereal feel.</div>
+<div class="abs pic hero-pic" style="--l:38.417%;--t:-1.149%;--w:70.000%;--ml:0.000%;--mt:17.049%;--mw:90.837%;--tt:9.34%;--tb:18.47%" ><img src="images/hero.webp" alt="Ornate illustrated frame with a rabbit, a painter, a lantern and an acorn"></div>
+<div class="abs t hi" style="--l:4.000%;--t:1.532%;--w:25.000%;--ml:30.544%;--mt:1.553%;--mw:55.777%" >Hi there!<br>my name is</div>
+<div class="abs t name" style="--l:9.167%;--t:4.103%;--w:46.667%;--ml:14.343%;--mt:4.395%;--mw:79.681%" ><span class="n1">Hillel</span><span class="n2">Bazak</span></div>
+<div class="abs t and" style="--l:18.167%;--t:10.777%;--w:25.000%;--ml:30.544%;--mt:10.625%;--mw:47.809%" >and im an<br>illustrator</div>
+<nav class="abs menu" style="--l:5.917%;--t:14.633%;--w:31.667%;--ml:9.031%;--mt:13.890%;--mw:79.283%" aria-label="Main"><a href="#story">my story</a><a href="#gallery">gallery</a><a href="#heritage">my heritage</a><a href="#contact">contact</a></nav>
+<div class="abs pic story-pic" style="--l:0.000%;--t:28.993%;--w:59.750%;--ml:0.000%;--mt:53.212%;--mw:59.097%;--tt:6.73%;--tb:4.46%" ><img src="images/story.webp" alt="Illustrated figure climbing a spiral of Hebrew letters beneath a clock" loading="lazy"></div>
+<h2 class="abs t big story-h big-s" style="--l:70.250%;--t:31.455%;--w:36.667%;--ml:9.562%;--mt:31.486%;--mw:87.649%" id="story">My<br>Story</h2>
+<p class="abs t sub story-s" style="--l:60.333%;--t:38.786%;--w:27.500%;--ml:25.896%;--mt:37.116%;--mw:69.057%" >living creative<br>life in an age<br>of uncertainty</p>
+<div class="abs t body story-b dk" style="--l:52.167%;--t:44.803%;--w:40.000%" ><b>For as long</b> as I can remember, creating, self-expression, and storytelling have been second nature to me, and I have grown to learn how effective and crucial these qualities are to the well-being of my environment, friends, and family. Among the variety of formats in which I have grown to express my creativity, I eventually fell in love with story illustration. Much like in writing, the details and composition in my illustrations are crafted carefully and<br><br>professionally to create a vivid, lifelike story.<br><br>I especially enjoy working with others and creative publishers in a way that enriches our lives and helps us grow along with the project.</div>
+<div class="abs t mbody story-b1 mb" style=";--ml:4.781%;--mt:42.164%;--mw:92.961%" ><b>For as long</b>as I can remember,<br>creating, self-expression, and<br>storytelling have been second nature<br>to me, and I have grown to learn how<br>effective and crucial these qualities are<br>to the well-being of my environment,<br>friends, and family. Among the variety<br>of formats in which I have grown to<br>express my creativity, I eventually fell<br>in love with story illustration. Much like<br>in writing, the details and composition<br>in my illustrations are crafted carefully<br>and professionally to create a vivid,</div>
+<div class="abs t mbody story-b2 mb" style=";--ml:4.781%;--mt:53.089%;--mw:66.401%" >lifelike story<b class="dot">.</b></div>
+<div class="abs t mbody story-b3 mb" style=";--ml:56.574%;--mt:53.283%;--mw:42.497%" >I especially<br>enjoy working<br>with others and<br>creative<br>publishers in a<br>way that<br>enriches our<br>lives and helps<br>us grow along<br>with the project.</div>
+<div class="abs pic heritage-pic" style="--l:52.833%;--t:54.814%;--w:47.167%;--ml:49.004%;--mt:71.020%;--mw:50.996%;--tt:81.9%;--tb:0.0%" ><img src="images/heritage.webp" alt="Illustrated group of bearded figures in fur hats beneath a stained-glass window" loading="lazy"></div>
+<h2 class="abs t big heritage-h" style="--l:15.083%;--t:72.101%;--w:40.000%;--ml:0.797%;--mt:68.955%;--mw:98.938%" id="heritage">My<br>Heritage</h2>
+<p class="abs t sub heritage-s dk" style="--l:8.333%;--t:78.282%;--w:27.500%" >The way my<br>culture<br>influences and<br>betters my art</p>
+<p class="abs t sub msub heritage-s2 mb" style=";--ml:9.296%;--mt:77.780%;--mw:39.841%" >The way<br>my<br>culture<br>influen<br>ces and<br>betters<br>my art</p>
+<div class="abs t body heritage-b dk" style="--l:4.000%;--t:85.066%;--w:39.167%" ><b>Judaism</b> has always been a great inspiration and truly the “soul” of my line of work. Coming from a tradition that values knowledge, aspiration, and the betterment of the world, it always finds its relevance in whatever project I’m working on—alongside the mystical and mysterious traditions that find their way into my work from time to time, giving it a magical, ethereal feel.</div>
+<div class="abs t mbody heritage-b2 mb" style=";--ml:1.328%;--mt:90.469%;--mw:98.274%" ><b>Judaism</b> has always been a great<br>inspiration and truly the “soul” of my line of<br>work. Coming from a tradition that values<br>knowledge, aspiration, and the betterment<br>of the world, it always finds its relevance in<br>whatever project I’m working on—alongside<br>the mystical and mysterious traditions that<br>find their way into my work from time to<br>time, giving it a magical, ethereal feel.</div>
 
 </header>
+<nav class="fnav" aria-label="Quick navigation"><a href="#story">my story</a><a href="#heritage">my heritage</a><a href="#gallery">gallery</a><a href="#contact">contact</a></nav>
 <main>
 <section class="gallery" id="gallery" aria-label="Gallery">
 <button class="card" style="--l:75.000%;--t:1.765%;--w:21.750%" data-full="images/g1.webp" aria-label="Enlarge illustration 1"><img src="images/g1.webp" alt="Illustration 1 from the gallery" loading="lazy" width="414" height="558"></button>
@@ -129,6 +143,9 @@ button.send:hover{background:#fff}
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged illustration"><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><img alt=""><button class="n" aria-label="Next">›</button></div>
 <script>
 (function(){
+var fn=document.querySelector('.fnav'),mn=document.querySelector('.menu');
+function chk(){fn.classList.toggle('on',mn.getBoundingClientRect().bottom<0)}
+window.addEventListener('scroll',chk,{passive:true});chk();
 var cards=[].slice.call(document.querySelectorAll('.card')),lb=document.getElementById('lb'),im=lb.querySelector('img'),i=0,last;
 function show(n){i=(n+cards.length)%cards.length;im.src=cards[i].dataset.full;im.alt=cards[i].getAttribute('aria-label').replace('Enlarge','')}
 function open(n){last=document.activeElement;show(n);lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus()}
