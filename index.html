@@ -6,35 +6,55 @@
 <title>Hillel Bazak — Illustrator</title>
 <meta name="description" content="Portfolio of Hillel Bazak, story illustrator.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,600;1,300;1,400;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,200;0,300;0,400;0,600;1,300;1,400;1,700&display=swap" rel="stylesheet">
 <style>
-:root{--teal:#7fb6bc;--deep:#3a5356;--ink:#fff;--paper:#efebe4}
+:root{--paper:#efebe4}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,system-ui,sans-serif;font-weight:300;color:var(--ink);background:#0f1516;-webkit-font-smoothing:antialiased}
+body{font-family:Inter,system-ui,sans-serif;font-weight:300;color:#fff;background:#0f1516;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
 :focus-visible{outline:2px solid #fff;outline-offset:3px}
-.top{position:relative;container-type:inline-size;aspect-ratio:1200/3656;background:linear-gradient(180deg,var(--teal) 0%,#5d8b91 38%,var(--deep) 100%);overflow:hidden}
-.abs{--u:calc(100cqw/1200);position:absolute;left:var(--l);top:var(--t);width:var(--w);scroll-margin-top:0}
-.pic img{width:100%;height:auto}
+.top{position:relative;container-type:inline-size;aspect-ratio:1512/3648;background:linear-gradient(180deg,#80b2b9 0%,#3b5258 90.2%,#3b5258 100%);overflow:hidden}
+.abs{--u:calc(100cqw/1512);position:absolute;left:var(--l);top:var(--t);width:var(--w)}
+.pic{z-index:1}.pic img{width:100%;height:auto;max-width:none}
 .mb{display:none}
-.name span{display:block}
-.t{line-height:1.12;font-size:calc(var(--fs,36)*var(--u))}
-.hi,.name,.and,.big,.sub{text-shadow:0 calc(5*var(--u)) calc(12*var(--u)) rgba(0,0,0,.38)}
-.hi,.and{--fs:38;line-height:1.18}
-.name{--fs:104;line-height:1.02;font-weight:400}
-.big{--fs:112;line-height:.98;font-weight:400}
-.sub{--fs:38;line-height:1.18}.big-s{--fs:138;line-height:.92}
-.body{--fs:22;line-height:1.4}
-.body b{font-weight:600;font-size:1.4em}
-.menu{display:grid;grid-template-columns:auto auto;column-gap:calc(40*var(--u));row-gap:calc(22*var(--u));font-style:italic;font-size:calc(25*var(--u));opacity:.92}
-.menu a{text-decoration:none;text-align:center}.menu a:hover{text-decoration:underline}
-.gallery{position:relative;container-type:inline-size;aspect-ratio:1200/3400;background:var(--paper) url(images/paper.jpg) repeat-y top/100% auto;scroll-margin-top:0}
-.card{--u:calc(100cqw/1200);position:absolute;left:var(--l);top:var(--t);width:var(--w);border:0;background:none;padding:0;cursor:zoom-in;transition:transform .25s}
+.t{font-size:calc(var(--fs,36)*var(--u));line-height:calc(var(--lh,45)*var(--u));white-space:nowrap;text-align:var(--ta,left);z-index:2}
+.t .n1,.t .n2{display:block}
+.t .n1{font-size:calc(var(--f1,100)*var(--u));line-height:calc(var(--f1,100)*var(--u))}
+.t .n2{font-size:calc(var(--f2,100)*var(--u));line-height:calc(var(--f2,100)*var(--u));margin-top:calc(var(--mt2,0)*var(--u))}
+.hi,.name,.and,.big,.story-s,.heritage-s{text-shadow:0 calc(5*var(--u)) calc(12*var(--u)) rgba(0,0,0,.35)}
+.name,.big{font-weight:400}
+.t b{font-weight:700}
+.body b,.spec b{font-size:calc(var(--bf,26)*var(--u))}
+.dot{font-size:1.5em;line-height:0}
+.heritage-b b{margin-right:calc(12*var(--u))}
+.btn{height:calc(var(--h,80)*var(--u));z-index:3}
+.btn a{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:calc(22*var(--u));text-decoration:none;font-size:calc(var(--fs,44)*var(--u));font-weight:200;color:#fff;border:calc(1.5*var(--u)) solid rgba(255,255,255,.22);box-shadow:0 calc(7*var(--u)) calc(10*var(--u)) rgba(0,0,0,.35),inset 0 calc(1.5*var(--u)) calc(2*var(--u)) rgba(255,255,255,.22);transition:transform .2s,filter .2s}
+.btn a:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.btn-teal a{background:linear-gradient(100deg,#3b6c72 0%,#5ca2a8 100%)}
+.btn-dark a{background:#213a3c;color:rgba(255,255,255,.9)}
+.btn-light a{background:#8bb9bd;color:#4b6e72}
+.abs[id]{scroll-margin-top:calc(30*var(--u))}
+.heritage-pic{height:calc(1351*var(--u));overflow:hidden;border-radius:0 0 calc(28*var(--u)) calc(28*var(--u))}
+.gallery{position:relative;container-type:inline-size;aspect-ratio:1512/3318;background:var(--paper) url(images/paper.jpg) repeat-y top/100% auto}
+.card{position:absolute;left:var(--l);top:var(--t);width:var(--w);border:0;background:none;padding:0;cursor:zoom-in;transition:transform .25s}
 .card:hover{transform:scale(1.025)}
 .card img{width:100%;height:auto}
-.card .door{position:absolute;left:8.7%;top:6.5%;width:82.5%;height:87%;object-fit:cover}
+/* top navbar (desktop) */
+.nav{--nu:calc(100vw/1512);position:fixed;top:0;left:0;right:0;z-index:60;height:calc(62*var(--nu));display:flex;align-items:center;padding:0 calc(87*var(--nu)) 0 calc(55*var(--nu));background:rgba(58,106,112,.58);-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);border-bottom:1px solid rgba(255,255,255,.2);box-shadow:0 3px 10px rgba(0,0,0,.18);transition:transform .35s ease,opacity .35s ease}
+.nav.hide{transform:translateY(-105%);opacity:0;pointer-events:none}
+.nav .logo-btn{display:block;background:none;border:0;padding:0;cursor:pointer;line-height:0}
+.nav .logo-btn img{width:calc(46*var(--nu));height:auto}
+.nav .dock-bar{width:calc(4*var(--nu));height:calc(40*var(--nu));margin:0 calc(26*var(--nu)) 0 calc(14*var(--nu))}
+.nav .dock-avail{font-size:calc(37*var(--nu));line-height:1}
+.nav .dock-dot{width:calc(17*var(--nu));height:calc(17*var(--nu));margin-left:calc(20*var(--nu));flex:none}
+.nav ul{margin-left:auto;display:flex;align-items:center;list-style:none;padding:0}
+.nav li{position:relative;padding:0 calc(38*var(--nu))}
+.nav li:last-child{padding-right:0}
+.nav li+li::before{content:"";position:absolute;left:0;top:50%;width:calc(2*var(--nu));height:calc(34*var(--nu));transform:translateY(-50%);background:rgba(255,255,255,.85)}
+.nav a{display:block;font-size:calc(36*var(--nu));line-height:1;font-weight:300;text-decoration:none;white-space:nowrap}
+.nav a:hover{text-decoration:underline;text-underline-offset:6px}
 .contact{background:linear-gradient(180deg,var(--deep) 0%,#243536 45%,#0f1516 100%);padding:clamp(56px,9vw,150px) 6% clamp(48px,7vw,110px);min-height:60vw}
 .contact-in{max-width:1040px;margin:0 auto;display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(32px,6vw,90px);align-items:start}
 .contact h2{font-weight:400;font-size:clamp(56px,7.7vw,112px);line-height:.98}
@@ -48,7 +68,6 @@ input::placeholder,textarea::placeholder{color:rgba(255,255,255,.5)}
 textarea{min-height:150px;resize:vertical}
 button.send{justify-self:start;padding:.8em 1.8em;border:0;border-radius:999px;background:var(--paper);color:#243536;font:inherit;font-weight:600;cursor:pointer}
 button.send:hover{background:#fff}
-
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .dock{position:fixed;top:14px;right:14px;z-index:40;width:max-content;max-width:calc(100vw - 28px);border-radius:22px;background:rgba(79,107,110,.93);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);box-shadow:0 8px 22px rgba(0,0,0,.32);transform:translateY(-110px);opacity:0;pointer-events:none;transition:transform .35s ease,opacity .35s ease;color:#fff}
 .dock.on{transform:none;opacity:1;pointer-events:auto}
@@ -64,87 +83,101 @@ button.send:hover{background:#fff}
 .dock.open .dock-grid{padding:6px 22px 16px}
 .dock-grid a{font-style:italic;font-weight:700;font-size:19px;text-decoration:none;white-space:nowrap;padding:3px 0;opacity:.95}
 .dock-grid a:hover,.dock-grid a:focus-visible{text-decoration:underline;opacity:1}
-@media (hover:hover) and (min-width:801px){.dock:hover .dock-links{grid-template-rows:1fr}.dock:hover .dock-grid{padding:6px 22px 16px}}
-@media (prefers-reduced-motion:reduce){.dock,.dock-links{transition:none}.dock-dot{animation:none}}
+.dock{display:none}
+.dock-head{display:flex;align-items:center;gap:6px;width:100%;padding:7px 12px 7px 12px;border:0;background:none;cursor:default}
+.logo-btn{display:block;background:none;border:0;padding:0;cursor:pointer;line-height:0;margin-right:6px}
+.dock-toggle{display:flex;align-items:center;gap:12px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px 4px}
+.dock-chev{width:15px;height:10px;flex:none;margin-left:2px;transition:transform .3s}
+.dock.open .dock-chev{transform:rotate(180deg)}
+.dock:not(.open) .dock-chev{animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(3px)}}
+@media (prefers-reduced-motion:reduce){.dock:not(.open) .dock-chev{animation:none}}
 .lb{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;background:rgba(15,21,22,.92);padding:4vh 4vw}
 .lb.on{display:flex}
 .lb img{max-height:92vh;max-width:92vw;width:auto;height:auto;border-radius:6px;box-shadow:0 10px 50px rgba(0,0,0,.5)}
 .lb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;width:46px;height:46px;border-radius:50%;font-size:26px;cursor:pointer}
 .lb .x{top:18px;right:18px}.lb .p{left:14px;top:50%}.lb .n{right:14px;top:50%}
- @media (max-width:800px){
- .dk{display:none}.mb{display:block}.story-pic{display:none}
- .top{aspect-ratio:753/5074;background:linear-gradient(180deg,#7fb5bb 0%,#3b5457 59%,#3a5356 100%)}
+
+@media (max-width:800px){
+ .dk{display:none!important}.mb{display:block}
+ .nav{display:none}
+ .top{aspect-ratio:753/6297;background:linear-gradient(180deg,#7eb5bb 0%,#395255 54.1%,#395255 100%)}
  .abs{--u:calc(100cqw/753);left:var(--ml);top:var(--mt);width:var(--mw)}
- .t{font-size:calc(var(--mf,36)*var(--u));line-height:calc(var(--mlh,44)*var(--u));white-space:nowrap;z-index:2}
- .pic{z-index:1}.pic img{margin:0}.hero-pic{z-index:3}.menu{z-index:4}.hero-pic img{width:111.3%;max-width:none}
- .hi{--mf:64;--mlh:75}.and{--mf:64;--mlh:79}
- .name{white-space:nowrap}.name .n1{font-size:calc(215*var(--u));line-height:calc(215*var(--u))}.name .n2{font-size:calc(165*var(--u));line-height:calc(165*var(--u));margin-top:calc(-25.6*var(--u))}
- .story-h{--mf:217;--mlh:156}.heritage-h{--mf:180;--mlh:168}
- .story-s{--mf:60;--mlh:79}.msub{--mf:64;--mlh:79.5}
- .story-b1{--mf:36.5;--mlh:44}.heritage-b2{--mf:36.4;--mlh:44}
- .mbody b{font-size:calc(65*var(--u));font-weight:700}.heritage-b2 b{font-size:calc(62*var(--u));margin:0 calc(14*var(--u)) 0 calc(15*var(--u))}
- .menu{display:grid;grid-template-columns:calc(258*var(--u)) 1fr;grid-template-rows:calc(70*var(--u)) calc(58*var(--u)) calc(58*var(--u));align-items:center;padding:calc(16*var(--u)) 0 calc(14*var(--u)) calc(50*var(--u));column-gap:0;row-gap:0;font-size:calc(42*var(--u));font-style:italic;font-weight:700;text-align:left;line-height:calc(58*var(--u));border-radius:calc(36*var(--u));background:rgba(82,109,112,.95);border:calc(2*var(--u)) solid rgba(255,255,255,.3);box-shadow:calc(-3*var(--u)) calc(7*var(--u)) calc(10*var(--u)) rgba(0,0,0,.38);opacity:1;z-index:4;color:#fff}
- .menu a{display:block;white-space:nowrap;text-transform:capitalize}
+ .t{font-size:calc(var(--mfs,36)*var(--u));line-height:calc(var(--mlh,45)*var(--u));text-align:var(--mta,left)}
+ .t .n1{font-size:calc(var(--mf1,100)*var(--u));line-height:calc(var(--mf1,100)*var(--u))}
+ .t .n2{font-size:calc(var(--mf2,100)*var(--u));line-height:calc(var(--mf2,100)*var(--u));margin-top:calc(var(--mmt2,0)*var(--u))}
+ .body b,.spec b{font-size:calc(var(--mbf,36)*var(--u))}
+ .btn{height:calc(var(--mh,93)*var(--u))}.btn a{font-size:calc(var(--mfs,50)*var(--u));border-radius:calc(30*var(--u))}
+ .abs[id]{scroll-margin-top:60px}
+ .heritage-pic{height:auto;overflow:visible;border-radius:0}
+ .heritage-b.mb{text-indent:calc(16*var(--u))}
+ .menu{display:grid;grid-template-columns:calc(258*var(--u)) 1fr;grid-template-rows:calc(70*var(--u)) calc(58*var(--u)) calc(58*var(--u));align-items:center;padding:calc(16*var(--u)) 0 calc(14*var(--u)) calc(50*var(--u));font-size:calc(42*var(--u));font-style:italic;font-weight:700;line-height:calc(58*var(--u));border-radius:calc(36*var(--u));background:rgba(82,109,112,.95);border:calc(2*var(--u)) solid rgba(255,255,255,.3);box-shadow:calc(-3*var(--u)) calc(7*var(--u)) calc(10*var(--u)) rgba(0,0,0,.38);z-index:6;color:#fff;height:auto}
+ .menu a{display:block;white-space:nowrap;text-decoration:none}
  .menu-head{grid-column:1/-1;display:flex;align-items:center;gap:calc(22*var(--u));margin-left:calc(-17*var(--u));font-style:normal;font-weight:300}
- .menu-head img{width:calc(67*var(--u));height:auto}
+ .menu-head .logo-btn{margin:0}.menu-head img{width:calc(67*var(--u));height:auto}
  .menu-head .dock-bar{width:calc(6*var(--u));height:calc(58*var(--u))}
  .menu-head .dock-avail{font-size:calc(35*var(--u))}
  .menu-head .dock-dot{width:calc(26*var(--u));height:calc(26*var(--u));margin-left:calc(4*var(--u))}
- .abs[id]{scroll-margin-top:50px}
+ .dock{display:block}
  .gallery{aspect-ratio:auto;columns:2;column-gap:12px;padding:22px 14px 40px;background-size:700px auto}
- .card{position:relative;left:auto;top:auto;width:100%;display:block;margin:0 0 12px;break-inside:avoid;--u:1px}
+ .card{position:relative;left:auto;top:auto;width:100%;display:block;margin:0 0 12px;break-inside:avoid}
  .contact{min-height:0}.contact-in{grid-template-columns:1fr}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.nav{transition:none}}
 </style>
 </head>
 <body>
-<header class="top" id="top">
-<div class="abs pic hero-pic" style="--l:38.417%;--t:-1.149%;--w:70.000%;--ml:0.000%;--mt:19.038%;--mw:90.837%;--tt:9.34%;--tb:18.47%" ><img src="images/hero.webp" alt="Ornate illustrated frame with a rabbit, a painter, a lantern and an acorn"></div>
-<div class="abs t hi" style="--l:4.000%;--t:1.532%;--w:25.000%;--ml:30.544%;--mt:1.734%;--mw:55.777%" >Hi there!<br>my name is</div>
-<div class="abs t name" style="--l:9.167%;--t:4.103%;--w:46.667%;--ml:14.343%;--mt:4.907%;--mw:79.681%" ><span class="n1">Hillel</span><span class="n2">Bazak</span></div>
-<div class="abs t and" style="--l:18.167%;--t:10.777%;--w:25.000%;--ml:30.544%;--mt:11.864%;--mw:47.809%" >and im an<br>illustrator</div>
-<nav class="abs menu" style="--l:5.917%;--t:14.633%;--w:31.667%;--ml:9.031%;--mt:15.274%;--mw:79.283%" aria-label="Main"><span class="menu-head mb"><img src="images/logo.webp" alt="" width="34" height="32"><span class="dock-bar"></span><span class="dock-avail">available</span><i class="dock-dot"></i></span><a href="#story">my story</a><a href="#gallery">gallery</a><a href="#heritage">my heritage</a><a href="#contact">contact</a></nav>
-<div class="abs pic story-pic" style="--l:0.000%;--t:28.993%;--w:59.750%;--ml:0.000%;--mt:59.421%;--mw:59.097%;--tt:6.73%;--tb:4.46%" ><img src="images/story.webp" alt="Illustrated figure climbing a spiral of Hebrew letters beneath a clock" loading="lazy"></div>
-<h2 class="abs t big story-h big-s" style="--l:70.250%;--t:31.455%;--w:36.667%;--ml:9.562%;--mt:35.160%;--mw:87.649%" id="story">My<br>Story</h2>
-<p class="abs t sub story-s" style="--l:60.333%;--t:38.786%;--w:27.500%;--ml:25.896%;--mt:41.447%;--mw:69.057%" >living creative<br>life in an age<br>of uncertainty</p>
-<div class="abs t body story-b dk" style="--l:52.167%;--t:44.803%;--w:40.000%" ><b>For as long</b> as I can remember, creating, self-expression, and storytelling have been second nature to me, and I have grown to learn how effective and crucial these qualities are to the well-being of my environment, friends, and family. Among the variety of formats in which I have grown to express my creativity, I eventually fell in love with story illustration. Much like in writing, the details and composition in my illustrations are crafted carefully and<br><br>professionally to create a vivid, lifelike story.<br><br>I especially enjoy working with others and creative publishers in a way that enriches our lives and helps us grow along with the project.</div>
-<div class="abs t mbody story-b1 mb" style=";--ml:4.781%;--mt:47.083%;--mw:92.961%" ><b>For as long</b>as I can remember,<br>creating, self-expression, and<br>storytelling have been second nature<br>to me, and I have grown to learn how<br>effective and crucial these qualities are<br>to the well-being of my environment,<br>friends, and family. Among the variety<br>of formats in which I have grown to<br>express my creativity, I eventually fell<br>in love with story illustration. Much like<br>in writing, the details and composition<br>in my illustrations are crafted carefully<br>and professionally to create a vivid,<br>lifelike story.<br><br>I especially enjoy working with others<br>and creative publishers in a way that<br>enriches our lives and helps us grow<br>along with the project.</div>
-<div class="abs pic heritage-pic" style="--l:52.833%;--t:54.814%;--w:47.167%;--ml:49.004%;--mt:67.639%;--mw:50.996%;--tt:81.9%;--tb:0.0%" ><img src="images/heritage.webp" alt="Illustrated group of bearded figures in fur hats beneath a stained-glass window" loading="lazy"></div>
-<h2 class="abs t big heritage-h" style="--l:15.083%;--t:72.101%;--w:40.000%;--ml:0.797%;--mt:65.333%;--mw:98.938%" id="heritage">My<br>Heritage</h2>
-<p class="abs t sub heritage-s dk" style="--l:8.333%;--t:78.282%;--w:27.500%" >The way my<br>culture<br>influences and<br>betters my art</p>
-<p class="abs t sub msub heritage-s2 mb" style=";--ml:9.296%;--mt:75.187%;--mw:39.841%" >The way<br>my<br>culture<br>influen<br>ces and<br>betters<br>my art</p>
-<div class="abs t body heritage-b dk" style="--l:4.000%;--t:85.066%;--w:39.167%" ><b>Judaism</b> has always been a great inspiration and truly the “soul” of my line of work. Coming from a tradition that values knowledge, aspiration, and the betterment of the world, it always finds its relevance in whatever project I’m working on—alongside the mystical and mysterious traditions that find their way into my work from time to time, giving it a magical, ethereal feel.</div>
-<div class="abs t mbody heritage-b2 mb" style=";--ml:1.328%;--mt:89.358%;--mw:98.274%" ><b>Judaism</b> has always been a great<br>inspiration and truly the “soul” of my line of<br>work. Coming from a tradition that values<br>knowledge, aspiration, and the betterment<br>of the world, it always finds its relevance in<br>whatever project I’m working on—alongside<br>the mystical and mysterious traditions that<br>find their way into my work from time to<br>time, giving it a magical, ethereal feel.</div>
+<header class="nav" id="nav"><button class="logo-btn" type="button" aria-label="Back to top"><img src="images/logo.webp" alt="" width="46" height="44"></button><span class="dock-bar"></span><span class="dock-avail">available</span><i class="dock-dot"></i>
+<nav aria-label="Main"><ul><li><a href="#story">My Story</a></li><li><a href="#heritage">My Heritage</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
+<div class="top" id="top" role="banner">
+<div class="abs pic hero-pic" style="--l:32.474%;--t:-7.730%;--w:75.463%;--ml:-12.616%;--mt:1.366%;--mw:160.292%;" ><img src="images/hero.webp" alt="Ornate illustrated frame with a rabbit, a painter, a lantern and an acorn"></div>
+<div class="abs t hi" style="--l:4.497%;--t:2.767%;--w:26.455%;--ml:0.000%;--mt:5.338%;--mw:100.000%;--fs:40;--lh:45;--mfs:34;--mlh:25;--mta:center" >Hi there!<br>My name is</div>
+<div class="abs t name" style="--l:8.598%;--t:5.175%;--w:39.683%;--ml:0.000%;--mt:6.241%;--mw:100.000%;--f1:138;--f2:125;--mt2:-17.8;--mf1:118;--mf2:96;--mmt2:-28;--mta:center" ><span class="n1">Hillel</span><span class="n2">Bazak</span></div>
+<div class="abs t and" style="--l:26.455%;--t:11.634%;--w:19.841%;--ml:27.756%;--mt:18.753%;--mw:53.121%;--fs:36;--lh:45;--mfs:32;--mlh:39;--mta:center" >and im an<br><b>Illustrator</b></div>
+<div class="abs btn btn-teal" style="--l:10.119%;--t:15.159%;--w:21.495%;--ml:20.186%;--mt:20.470%;--mw:55.246%;--h:85;--mh:93;--fs:44;--mfs:50" ><a href="#gallery">See Gallery</a></div>
+<div class="abs t spec dk dk" style="--l:4.960%;--t:18.640%;--w:34.392%;--fs:25.5;--lh:30;--bf:25.5" ><b>I specialize in</b> creating Life-filled and<br>detailed worlds, designing emotionally<br>expressive characters, and following<br>narrative and tone, all with a distinctive,<br>traditional style.</div>
+<div class="abs pic story-pic dk dk" style="--l:0.463%;--t:24.616%;--w:58.862%;" ><img src="images/story.webp" alt="Illustrated figure climbing a spiral of Hebrew letters beneath a clock" loading="lazy"></div>
+<div class="abs pic story-pic mb mb" style="--ml:-1.594%;--mt:40.972%;--mw:101.594%;" ><img src="images/story-m.webp" alt="Illustrated figure climbing a spiral of Hebrew letters beneath a clock" loading="lazy"></div>
+<h2 class="abs t big story-h" style="--l:53.902%;--t:28.810%;--w:46.296%;--ml:0.000%;--mt:24.574%;--mw:100.000%;--f1:176;--f2:150;--mt2:-44.6;--mf1:172;--mf2:147;--mmt2:-39.4;--mta:center" id="story"><span class="n1">My</span><span class="n2">Story</span></h2>
+<p class="abs t story-s dk" style="--l:67.593%;--t:37.083%;--w:27.778%;--fs:50;--lh:59" >living creative<br>life in an age<br>of uncertainty</p>
+<p class="abs t story-s mb" style="--ml:0.000%;--mt:29.206%;--mw:100.000%;--mfs:45;--mlh:57;--mta:center" >living creative life in<br>an age of<br>uncertainty</p>
+<div class="abs t body story-b dk dk" style="--l:51.786%;--t:42.567%;--w:50.265%;--fs:26.5;--lh:35;--bf:48" ><b>For as long</b>as I can remember,<br>creating, self-expression, and storytelling<br>have been second nature to me, and I have<br>grown to learn how effective and crucial<br>these qualities are to the well-being of my<br>environment, friends, and family. Among the<br>variety of formats in which I have grown to<br>express my creativity, I eventually fell in love<br>with story illustration. Much like in writing,<br>the details and composition in my<br>illustrations are crafted carefully and</div>
+<div class="abs t body story-b dk dk" style="--l:51.786%;--t:53.806%;--w:50.265%;--fs:26.5;--lh:35;--bf:40" >professionally to create a vivid, lively story<b class="dot">.</b></div>
+<div class="abs t body story-b dk dk" style="--l:51.786%;--t:55.698%;--w:50.265%;--fs:26.5;--lh:35.2" >I especially enjoy working with others and<br>creative publishers in a way that enriches<br>our lives and helps us grow along with the<br>project.</div>
+<div class="abs t body story-b mb mb" style="--ml:6.640%;--mt:32.519%;--mw:92.961%;--mfs:36.5;--mlh:44;--mbf:64" ><b>For as long</b>as I can remember,<br>creating, self-expression, and<br>storytelling have been second nature<br>to me, and I have grown to learn how<br>effective and crucial these qualities are<br>to the well-being of my environment,<br>friends, and family. Among the variety<br>of formats in which I have grown to<br>express my creativity, I eventually fell<br>in love with story illustration. Much like<br>in writing, the details and composition<br>in my illustrations are crafted carefully<br>and professionally to create a vivid,</div>
+<div class="abs t body story-b mb mb" style="--ml:6.640%;--mt:42.238%;--mw:66.401%;--mfs:36.5;--mlh:44;--mbf:50" >lively story<b class="dot">.</b></div>
+<div class="abs t body ask dk" style="--l:51.257%;--t:60.705%;--w:33.069%;--fs:26;--lh:32" >want to know more about me?</div>
+<div class="abs t body ask mb" style="--ml:0.000%;--mt:76.782%;--mw:100.000%;--mfs:33;--mlh:40;--mta:center" >want to know more<br>about me?</div>
+<div class="abs btn btn-dark" style="--l:60.847%;--t:63.048%;--w:25.000%;--ml:16.600%;--mt:79.054%;--mw:64.675%;--h:93;--mh:121;--fs:44;--mfs:50" ><a href="https://www.instagram.com/hillel_bazak/" target="_blank" rel="noopener">Social Media</a></div>
+<div class="abs btn btn-light" style="--l:60.847%;--t:66.694%;--w:25.000%;--ml:16.600%;--mt:81.769%;--mw:64.675%;--h:95;--mh:120;--fs:44;--mfs:50" ><a href="https://docs.google.com/document/d/1QU0InAjnsvJiM7QjuNbXfn0stjBC1aeshJ4-lioEyOA/edit?usp=drive_link" target="_blank" rel="noopener">My Resume</a></div>
+<h2 class="abs t big heritage-h" style="--l:19.841%;--t:73.887%;--w:37.698%;--ml:0.000%;--mt:59.012%;--mw:100.000%;--f1:179;--f2:140;--mt2:-28.4;--mf1:186;--mf2:150;--mmt2:-35.6;--ta:right;--mta:center" id="heritage"><span class="n1">My</span><span class="n2">Heritage</span></h2>
+<p class="abs t heritage-s" style="--l:6.217%;--t:82.876%;--w:27.778%;--ml:0.000%;--mt:63.717%;--mw:100.000%;--fs:50;--lh:60;--mfs:46;--mlh:58;--mta:center" >The way my<br>culture<br>influences and<br>betters my art</p>
+<div class="abs t body heritage-b dk dk" style="--l:30.291%;--t:83.759%;--w:27.778%;--fs:26;--lh:34;--bf:46" ><b>Judaism</b> has always<br>been a great inspiration and<br>truly the "soul" of my line of<br>work. Coming from a tradition<br>that values knowledge,<br>aspiration, and the betterment<br>of the world, it always finds its<br>relevance in whatever project<br>I’m working on—alongside the<br>mystical and mysterious<br>traditions that find their way<br>into my work from time to<br>time, giving it a magical,<br>ethereal feel.</div>
+<div class="abs t body heritage-b mb mb" style="--ml:4.250%;--mt:68.245%;--mw:95.618%;--mfs:36.5;--mlh:44.6;--mbf:56" ><b>Judaism</b> has always been a<br>great inspiration and truly the "soul" of<br>my line of work. Coming from a tradition<br>that values knowledge, aspiration, and<br>the betterment of the world, it always<br>finds its relevance in whatever project<br>I’m working on—alongside the mystical<br>and mysterious traditions that find their<br>way into my work from time to time,<br>giving it a magical, ethereal feel.</div>
+<div class="abs btn btn-teal contact-btn dk dk" style="--l:5.489%;--t:94.490%;--w:21.495%;--h:80;--fs:44" ><a href="#contact">Contact</a></div>
+<div class="abs pic heritage-pic" style="--l:63.029%;--t:61.376%;--w:35.913%;--ml:6.906%;--mt:79.768%;--mw:67.862%;" ><img src="images/heritage.webp" alt="Illustrated group of bearded figures in fur hats beneath a stained-glass window" loading="lazy"></div>
+<nav class="abs menu mb" style="--ml:9.031%;--mt:0.381%;--mw:79.283%" aria-label="Main"><span class="menu-head"><button class="logo-btn" type="button" aria-label="Back to top"><img src="images/logo.webp" alt="" width="34" height="32"></button><span class="dock-bar"></span><span class="dock-avail">available</span><i class="dock-dot"></i></span><a href="#story">My Story</a><a href="#heritage">My Heritage</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
 
-</header>
-<div class="dock" id="dock">
-<button class="dock-head" type="button" aria-expanded="false" aria-controls="dock-links"><img class="dock-logo" src="images/logo.webp" alt="" width="42" height="40"><span class="dock-bar"></span><span class="dock-avail">available</span><i class="dock-dot"></i><span class="sr">Open menu</span></button>
-<nav class="dock-links" id="dock-links" aria-label="Quick navigation"><div class="dock-grid"><a href="#story">My Story</a><a href="#heritage">My Heritage</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div></nav>
 </div>
+<div class="dock" id="dock"><div class="dock-head"><button class="logo-btn" type="button" aria-label="Back to top"><img class="dock-logo" src="images/logo.webp" alt="" width="42" height="40"></button><button class="dock-toggle" type="button" aria-expanded="false" aria-controls="dock-links"><span class="dock-bar"></span><span class="dock-avail">available</span><i class="dock-dot"></i><svg class="dock-chev" viewBox="0 0 14 9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 1.5l5.5 5.5 5.5-5.5"/></svg><span class="sr">Open menu</span></button></div>
+<nav class="dock-links" id="dock-links" aria-label="Quick navigation"><div class="dock-grid"><a href="#story">My Story</a><a href="#heritage">My Heritage</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div></nav></div>
 <main>
 <section class="gallery" id="gallery" aria-label="Gallery">
-<button class="card" style="--l:75.000%;--t:1.765%;--w:21.750%" data-full="images/g1.webp" aria-label="Enlarge illustration 1"><img src="images/g1.webp" alt="Illustration 1 from the gallery" loading="lazy" width="414" height="558"></button>
-<button class="card" style="--l:41.667%;--t:1.706%;--w:31.583%" data-full="images/g2.webp" aria-label="Enlarge illustration 2"><img src="images/g2.webp" alt="Illustration 2 from the gallery" loading="lazy" width="606" height="831"></button>
-<button class="card" style="--l:19.667%;--t:1.706%;--w:20.000%" data-full="images/g3.webp" aria-label="Enlarge illustration 3"><img src="images/g3.webp" alt="Illustration 3 from the gallery" loading="lazy" width="385" height="838"></button>
-<button class="card" style="--l:3.167%;--t:1.706%;--w:15.917%" data-full="images/g4.webp" aria-label="Enlarge illustration 4"><img src="images/g4.webp" alt="Illustration 4 from the gallery" loading="lazy" width="307" height="417"></button>
-<button class="card" style="--l:75.417%;--t:12.471%;--w:21.000%" data-full="images/door.webp" aria-label="Enlarge illustration 5"><img class="bg" src="images/g6.webp" alt="" loading="lazy"><img class="door" src="images/door.webp" alt="Illustration of a boy with an eyepatch walking out of an arched doorway" loading="lazy"></button>
-<button class="card" style="--l:3.167%;--t:9.412%;--w:15.917%" data-full="images/g5.webp" aria-label="Enlarge illustration 6"><img src="images/g5.webp" alt="Illustration 6 from the gallery" loading="lazy" width="307" height="417"></button>
-<button class="card" style="--l:42.000%;--t:17.529%;--w:31.000%" data-full="images/g7.webp" aria-label="Enlarge illustration 7"><img src="images/g7.webp" alt="Illustration 7 from the gallery" loading="lazy" width="595" height="628"></button>
-<button class="card" style="--l:4.000%;--t:17.529%;--w:36.500%" data-full="images/g8.webp" aria-label="Enlarge illustration 8"><img src="images/g8.webp" alt="Illustration 8 from the gallery" loading="lazy" width="699" height="1088"></button>
-<button class="card" style="--l:79.833%;--t:29.412%;--w:16.833%" data-full="images/g9.webp" aria-label="Enlarge illustration 9"><img src="images/g9.webp" alt="Illustration 9 from the gallery" loading="lazy" width="326" height="444"></button>
-<button class="card" style="--l:60.667%;--t:29.412%;--w:16.833%" data-full="images/g10.webp" aria-label="Enlarge illustration 10"><img src="images/g10.webp" alt="Illustration 10 from the gallery" loading="lazy" width="323" height="440"></button>
-<button class="card" style="--l:42.000%;--t:29.471%;--w:16.833%" data-full="images/g11.webp" aria-label="Enlarge illustration 11"><img src="images/g11.webp" alt="Illustration 11 from the gallery" loading="lazy" width="325" height="443"></button>
-<button class="card" style="--l:60.500%;--t:38.059%;--w:36.250%" data-full="images/g12.webp" aria-label="Enlarge illustration 12"><img src="images/g12.webp" alt="Illustration 12 from the gallery" loading="lazy" width="694" height="895"></button>
-<button class="card" style="--l:38.833%;--t:38.235%;--w:18.833%" data-full="images/g13.webp" aria-label="Enlarge illustration 13"><img src="images/g13.webp" alt="Illustration 13 from the gallery" loading="lazy" width="359" height="605"></button>
-<button class="card" style="--l:4.500%;--t:38.353%;--w:31.583%" data-full="images/g14.webp" aria-label="Enlarge illustration 14"><img src="images/g14.webp" alt="Illustration 14 from the gallery" loading="lazy" width="608" height="600"></button>
-<button class="card" style="--l:61.167%;--t:55.353%;--w:35.000%" data-full="images/g15.webp" aria-label="Enlarge illustration 15"><img src="images/g15.webp" alt="Illustration 15 from the gallery" loading="lazy" width="675" height="652"></button>
-<button class="card" style="--l:4.333%;--t:50.353%;--w:53.333%" data-full="images/g16.webp" aria-label="Enlarge illustration 16"><img src="images/g16.webp" alt="Illustration 16 from the gallery" loading="lazy" width="1024" height="1692"></button>
-<button class="card" style="--l:61.167%;--t:68.176%;--w:35.000%" data-full="images/g17.webp" aria-label="Enlarge illustration 17"><img src="images/g17.webp" alt="Illustration 17 from the gallery" loading="lazy" width="675" height="638"></button>
-<button class="card" style="--l:60.667%;--t:81.059%;--w:34.750%" data-full="images/g18.webp" aria-label="Enlarge illustration 18"><img src="images/g18.webp" alt="Illustration 18 from the gallery" loading="lazy" width="666" height="852"></button>
-<button class="card" style="--l:32.833%;--t:82.471%;--w:25.417%" data-full="images/g21.webp" aria-label="Enlarge illustration 19"><img src="images/g21.webp" alt="Illustration 19 from the gallery" loading="lazy" width="498" height="386"></button>
-<button class="card" style="--l:4.500%;--t:82.471%;--w:26.083%" data-full="images/g20.webp" aria-label="Enlarge illustration 20"><img src="images/g20.webp" alt="Illustration 20 from the gallery" loading="lazy" width="502" height="777"></button>
-<button class="card" style="--l:32.833%;--t:89.588%;--w:25.833%" data-full="images/g19.webp" aria-label="Enlarge illustration 21"><img src="images/g19.webp" alt="Illustration 21 from the gallery" loading="lazy" width="488" height="379"></button>
+<button class="card" style="--l:66.402%;--t:1.929%;--w:31.217%" data-full="images/gallery-01.webp" aria-label="Enlarge illustration 1"><img src="images/gallery-01.webp" alt="Illustration 1 from the gallery" loading="lazy" width="472" height="608"></button>
+<button class="card" style="--l:33.069%;--t:1.929%;--w:31.746%" data-full="images/gallery-02.webp" aria-label="Enlarge illustration 2"><img src="images/gallery-02.webp" alt="Illustration 2 from the gallery" loading="lazy" width="480" height="612"></button>
+<button class="card" style="--l:3.175%;--t:1.808%;--w:28.042%" data-full="images/gallery-03.webp" aria-label="Enlarge illustration 3"><img src="images/gallery-03.webp" alt="Illustration 3 from the gallery" loading="lazy" width="424" height="616"></button>
+<button class="card" style="--l:66.402%;--t:21.218%;--w:31.217%" data-full="images/gallery-04.webp" aria-label="Enlarge illustration 4"><img src="images/gallery-04.webp" alt="Illustration 4 from the gallery" loading="lazy" width="472" height="621"></button>
+<button class="card" style="--l:33.069%;--t:21.218%;--w:31.217%" data-full="images/gallery-05.webp" aria-label="Enlarge illustration 5"><img src="images/gallery-05.webp" alt="Illustration 5 from the gallery" loading="lazy" width="472" height="444"></button>
+<button class="card" style="--l:3.175%;--t:21.218%;--w:28.042%" data-full="images/gallery-06.webp" aria-label="Enlarge illustration 6"><img src="images/gallery-06.webp" alt="Illustration 6 from the gallery" loading="lazy" width="424" height="444"></button>
+<button class="card" style="--l:66.667%;--t:40.747%;--w:30.688%" data-full="images/gallery-07.webp" aria-label="Enlarge illustration 7"><img src="images/gallery-07.webp" alt="Illustration 7 from the gallery" loading="lazy" width="464" height="456"></button>
+<button class="card" style="--l:2.778%;--t:33.484%;--w:61.971%" data-full="images/gallery-08.webp" aria-label="Enlarge illustration 8"><img src="images/gallery-08.webp" alt="Illustration 8 from the gallery" loading="lazy" width="937" height="590"></button>
+<button class="card" style="--l:66.402%;--t:55.335%;--w:31.217%" data-full="images/gallery-09.webp" aria-label="Enlarge illustration 9"><img src="images/gallery-09.webp" alt="Illustration 9 from the gallery" loading="lazy" width="472" height="433"></button>
+<button class="card" style="--l:38.624%;--t:51.477%;--w:25.926%" data-full="images/gallery-10.webp" aria-label="Enlarge illustration 10"><img src="images/gallery-10.webp" alt="Illustration 10 from the gallery" loading="lazy" width="392" height="528"></button>
+<button class="card" style="--l:3.439%;--t:51.597%;--w:32.275%" data-full="images/gallery-11.webp" aria-label="Enlarge illustration 11"><img src="images/gallery-11.webp" alt="Illustration 11 from the gallery" loading="lazy" width="488" height="800"></button>
+<button class="card" style="--l:66.402%;--t:69.198%;--w:31.217%" data-full="images/gallery-12.webp" aria-label="Enlarge illustration 12"><img src="images/gallery-12.webp" alt="Illustration 12 from the gallery" loading="lazy" width="472" height="444"></button>
+<button class="card" style="--l:38.624%;--t:68.596%;--w:25.926%" data-full="images/gallery-13.webp" aria-label="Enlarge illustration 13"><img src="images/gallery-13.webp" alt="Illustration 13 from the gallery" loading="lazy" width="392" height="856"></button>
+<button class="card" style="--l:3.439%;--t:77.034%;--w:32.275%" data-full="images/gallery-14.webp" aria-label="Enlarge illustration 14"><img src="images/gallery-14.webp" alt="Illustration 14 from the gallery" loading="lazy" width="488" height="544"></button>
+<button class="card" style="--l:66.402%;--t:83.424%;--w:31.217%" data-full="images/gallery-15.webp" aria-label="Enlarge illustration 15"><img src="images/gallery-15.webp" alt="Illustration 15 from the gallery" loading="lazy" width="472" height="364"></button>
 
 </section>
 <section class="contact" id="contact">
@@ -163,14 +196,25 @@ button.send:hover{background:#fff}
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Enlarged illustration"><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><img alt=""><button class="n" aria-label="Next">›</button></div>
 <script>
 (function(){
-var fn=document.getElementById('dock'),mn=document.querySelector('.menu'),hd=fn.querySelector('.dock-head');
-function chk(){var on=mn.getBoundingClientRect().bottom<0;fn.classList.toggle('on',on);if(!on)tog(false)}
+var nav=document.getElementById('nav'),tm,hov=false;
+function atTop(){return window.scrollY<80}
+function mob(){return window.innerWidth<=800}
+function navShow(){nav.classList.remove('hide')}
+function hideSoon(){clearTimeout(tm);tm=setTimeout(function(){if(!atTop()&&!hov)nav.classList.add('hide')},1500)}
+if(!atTop())nav.classList.add('hide');
+window.addEventListener('scroll',function(){if(mob())return;navShow();if(!atTop())hideSoon()},{passive:true});
+nav.addEventListener('mouseenter',function(){hov=true;navShow()});nav.addEventListener('mouseleave',function(){hov=false;hideSoon()});
+nav.addEventListener('focusin',navShow);
+document.addEventListener('mousemove',function(e){if(!mob()&&e.clientY<60&&!atTop()){navShow();hideSoon()}});
+document.querySelectorAll('.logo-btn').forEach(function(b){b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})})});
+var fn=document.getElementById('dock'),mn=document.querySelector('.menu'),hd=fn.querySelector('.dock-toggle');
+function chk(){var on=mob()&&mn.getBoundingClientRect().bottom<0;fn.classList.toggle('on',on);if(!on)tog(false)}
 function tog(v){fn.classList.toggle('open',v);hd.setAttribute('aria-expanded',v)}
 hd.addEventListener('click',function(){tog(!fn.classList.contains('open'))});
-fn.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){tog(false)})});
+fn.querySelectorAll('.dock-grid a').forEach(function(a){a.addEventListener('click',function(){tog(false)})});
 document.addEventListener('click',function(e){if(!fn.contains(e.target))tog(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')tog(false)});
-window.addEventListener('scroll',chk,{passive:true});chk();
+window.addEventListener('scroll',chk,{passive:true});window.addEventListener('resize',chk);chk();
 var cards=[].slice.call(document.querySelectorAll('.card')),lb=document.getElementById('lb'),im=lb.querySelector('img'),i=0,last;
 function show(n){i=(n+cards.length)%cards.length;im.src=cards[i].dataset.full;im.alt=cards[i].getAttribute('aria-label').replace('Enlarge','')}
 function open(n){last=document.activeElement;show(n);lb.classList.add('on');document.body.style.overflow='hidden';lb.querySelector('.x').focus()}
